@@ -1,6 +1,6 @@
 # Wait Profile Coverage Audit
 
-Generated: 2026-12-15T20:39:44+09:00
+Generated: 2026-12-16T16:09:11+09:00
 
 This report does not invent facility IDs. Mapping issues are reported for manual verification.
 
